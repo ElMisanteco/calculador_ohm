@@ -32,7 +32,7 @@ ruby 4.0.4 (2026-05-12 revision b89eb1bcbf) +PRISM [x86_64-linux]
 
 En el caso contrario se debe instalar alguna versión, para esto se tienen los recursos en la siguiente ruta:
 
-https://www.ruby-lang.org/es/downloads/
+**[Guía de instalación de Ruby](https://www.ruby-lang.org/es/downloads/)**
 
 ## Aplicación
 
